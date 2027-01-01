@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/zeus.jpeg" alt="Zeus" width="100%" />
+  <img src="./assets/zeus.jpeg" alt="Zeus" width="100%" height="250" />
 
 # Alisson Alves Machado
 
